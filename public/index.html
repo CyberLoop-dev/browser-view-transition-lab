@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>View Transition Lab</title><link rel="stylesheet" href="styles.css"></head>
+<body><header><p class="eyebrow">BROWSER API EXPLORER</p><h1>View Transition Lab</h1><p>Trigger a document transition and inspect its lifecycle callbacks.</p></header>
+<main><section class="stage" id="stage"><div class="orb"></div><div><span class="tag" id="mode">STATE A</span><h2 id="heading">A calm starting point</h2><p id="copy">Change the scene to see how the browser animates between DOM states.</p></div></section>
+<div class="actions"><button id="toggle">Transition to state B</button><button id="skip" class="secondary">Skip active transition</button><label><input id="reduced" type="checkbox"> Respect reduced motion</label></div>
+<section class="log"><div class="log-head"><h2>Lifecycle log</h2><button id="clear" class="secondary">Clear</button></div><ol id="events"><li>Ready. Click the transition button.</li></ol></section>
+<p class="note" id="support"></p></main><script src="app.js"></script></body></html>

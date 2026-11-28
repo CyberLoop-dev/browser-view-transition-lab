@@ -1,0 +1,1 @@
+{"name":"browser-view-transition-lab","version":"1.0.0","private":true,"description":"A local browser playground for the View Transitions API.","scripts":{"start":"node server.js"}}

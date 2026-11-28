@@ -9,7 +9,7 @@
 [![Stars](https://img.shields.io/github/stars/CyberLoop-dev/browser-view-transition-lab?style=social)](https://github.com/CyberLoop-dev/browser-view-transition-lab/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/CyberLoop-dev/browser-view-transition-lab)](https://github.com/CyberLoop-dev/browser-view-transition-lab/commits/main)
 
-<img src="public/assets/mark.svg" width="96" alt="View Transition Lab mark">
+<img src="assets/mark.svg" width="96" alt="View Transition Lab mark">
 
 </div>
 
